@@ -1,0 +1,105 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.1.2/css/all.min.css"
+      integrity="sha512-1sCRPdkRXhBV2PBLUdRb4tMg1w2YPf37qatUFeS7zlBy7jJI8Lf4VHwWfZZfpXtYSLy85pkm9GaYVYMfw5BC1A=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+      <link rel="stylesheet" href="css/output.css">
+  </head>
+  <body>
+    <!-- <div class="bg-green-900 text-white">
+      <h1 class="text-2xl font-bold mb-4">Hello, Tailwind CSS!</h1>
+      <p class="text-orange-300">
+        This is a simple example of using Tailwind CSS in a web page.
+      </p>
+    </div> -->
+
+    <!-- <div class="bg-emerald-500 rounded-full w-53 h-53 m-auto shadow-2xl grid place-content-center">
+    <div class="bg-teal-200 w-32 h-32 rounded-full grid place-content-center">
+      <div class="bg-red-500 w-15 h-15 rounded-full"></div>
+    </div>
+    </div> -->
+
+ <div class=" max-w-lg pt-16 px-4 sm:px-6 flex flex-col gap-6 mx-auto  ">
+      <header class="flex gap-4  font-normal items-center">
+        <img src="./img/note.png" alt="" />
+        <h1 class="text-[35px] text-slate-700">Shopping List</h1>
+      </header>
+      <form id="item-form" class=" flex flex-col gap-6" >
+        <div class="form-control">
+          <input
+            type="text"
+            class="w-full border-slate-500 border rounded-lg outline-0 p-2 placeholder:text-xl"
+             id="item-input"
+            name="item"
+            placeholder="Enter Item"
+           />
+        </div>
+        <div>
+          <button type="submit" class="bg-gray-800 dark:text-white px-6 py-2 rounded-lg  transition-all duration-100 ease-in-out  hover:opacity-90 cursor-pointer">
+            <i class="fa-solid fa-plus"></i> Add Item
+          </button>
+        </div>
+      </form>
+
+      <div class="mt-0.4">
+        <input
+          type="text"
+          class="w-full border-b border-gray-400 placeholder:text-xl outline-0 p-1 "
+          id="filter"
+          placeholder="Filter Items"
+        />
+      </div>
+
+      <ul id="item-list" class="flex flex-col  gap-4">
+        <!-- <li class="w-full sm:w-9/20  p-2 border border-gray-400 rounded-lg flex justify-between font-bold">
+          Apples
+          <button class="remove-item btn-link">
+            <i class="fa-solid fa-xmark text-red-500 cursor-pointer"></i>
+          </button>
+        </li>
+        <li class="w-full sm:w-9/20 p-2 border border-gray-400 rounded-lg flex justify-between font-bold">
+          Orange Juice
+          <button class="remove-item btn-link ">
+            <i class="fa-solid fa-xmark  text-red-500 cursor-pointer"></i>
+          </button>
+        </li>
+        <li class="w-full sm:w-9/20  p-2 border border-gray-400 rounded-lg flex justify-between font-bold">
+          eggs
+          <button class="remove-item btn-link ">
+            <i class="fa-solid fa-xmark  text-red-500 cursor-pointer"></i>
+          </button>
+        </li>
+        <li class="w-full sm:w-9/20  p-2 border border-gray-400 rounded-lg flex justify-between font-bold">
+          eggnog
+          <button class="remove-item btn-link ">
+            <i class="fa-solid fa-xmark  text-red-500 cursor-pointer"></i>
+          </button>
+        </li>
+        <li class="w-full sm:w-9/20  p-2 border border-gray-400 rounded-lg flex justify-between font-bold">
+          Milk
+          <button class="remove-item btn-link ">
+            <i class="fa-solid fa-xmark  text-red-500 cursor-pointer"></i>
+          </button>
+        </li> -->
+      </ul>
+
+      <button id="clear" class="border  border-gray-400 rounded-lg p-2 cursor-pointer hover:bg-gray-50">Clear All</button>
+    </div>
+
+
+
+
+
+
+<script src="./js/script.js"></script>
+  </body>
+</html>

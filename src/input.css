@@ -1,0 +1,13 @@
+@import "tailwindcss";
+
+
+
+/* Custom styles can be added here */
+.radial-gradient {
+  background: radial-gradient(circle at center, #ff7e5f, #feb47b);
+}
+
+.radial-blue{
+    background: radial-gradient(lightyellow, skyblue);
+}
+
